@@ -1,0 +1,41 @@
+{
+  "title": "OceanBase Cloud Platform Documentation",
+  "description": "OceanBase Cloud Platform (OCP) is a management platform designed for OceanBase database clusters. It provides graphical management for OceanBase clusters, including full lifecycle management of database components and related resources.",
+  "author": "OceanBase",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "root": "./",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "search",
+    "sharing",
+    "livereload",
+    "fontsettings",
+    "lunr"
+  ],
+  "pluginsConfig": {
+    "fontsettings": {
+      "theme": "white",
+      "family": "sans",
+      "size": 2
+    },
+    "sharing": {
+      "facebook": true,
+      "twitter": true,
+      "google": false,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": [
+        "facebook",
+        "google",
+        "twitter",
+        "weibo",
+        "instapaper"
+      ]
+    }
+  }
+}
